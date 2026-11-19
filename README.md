@@ -1,5 +1,8 @@
 # Kit grátis: Short animado com IA por R$0 (o Short do martelo)
 
+Feita por [Matheus Celtic](https://matheusceltic.com), criador da Criadores IA. Guia completo em português: [matheusceltic.com/guias/videos-animados-ia-gratis/](https://matheusceltic.com/guias/videos-animados-ia-gratis/) · [YouTube](https://www.youtube.com/@celticmatheus1)
+
+
 Um Short vertical de 16 segundos (720x1280, 30 fps): um boneco palito com um martelo de raio quebra três muros, o
 quarto muro derruba ele, ele levanta, carrega o raio, quebra o último muro e corre até a bandeira enquanto a noite
 vira amanhecer. **Tudo desenhado por código** — sem imagem de IA, sem vídeo de IA — e **até o som e a trilha são
