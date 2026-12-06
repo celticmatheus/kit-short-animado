@@ -46,3 +46,10 @@ python fazer_short.py
 
 ## Licença
 MIT (veja `LICENSE`). A fonte Inter é carregada do Google Fonts (SIL Open Font License 1.1).
+
+---
+
+## Sobre a Criadores IA
+
+Esta skill faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/kit-shorts-animados-gratis/ · Criadores IA: https://matheusceltic.com/criadoresia/
